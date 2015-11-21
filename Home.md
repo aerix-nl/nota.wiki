@@ -6,7 +6,7 @@ Welcome to the Nota wiki!
 
 * [About Nota client](https://github.com/aerix-nl/nota/wiki/About-Nota-client)
 * [Loading Nota client](https://github.com/aerix-nl/nota/wiki/Loading-Nota-client)
-* [Nota client API](https://github.com/aerix-nl/nota/blob/master/src/client.coffee) (coming soon)
+* [Nota client API](https://github.com/aerix-nl/nota/wiki/Nota-client-API)
 
 #### Designing templates
 
@@ -20,3 +20,6 @@ customizing for your own cuse from there on:
 
 They are extensively commented and should help you give an idea of the
 template structure, and how to interface with Nota in your document.
+
+#### Other
+* [Known problems](https://github.com/aerix-nl/nota/wiki/Known-problems)
