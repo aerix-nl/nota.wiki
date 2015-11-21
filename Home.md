@@ -9,4 +9,14 @@ Welcome to the Nota wiki!
 * [Nota client API](https://github.com/aerix-nl/nota/blob/master/src/client.coffee) (coming soon)
 
 #### Designing templates
+
 * Template types
+
+For now we recommend cloning one of the following free example templates, and
+customizing for your own cuse from there on:
+
+* [Example fiscal document](https://github.com/aerix-nl/nota-invoice-template) (invoice/quotation)
+* [Example report document](https://github.com/aerix-nl/nota-document-template) (LaTeX style document)
+
+They are extensively commented and should help you give an idea of the
+template structure, and how to interface with Nota in your document.
