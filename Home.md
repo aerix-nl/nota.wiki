@@ -1,6 +1,10 @@
 Welcome to the Nota wiki!
-
 # Index
+
+#### Nota server
+Coming soon
+* About Nota server
+* Nota server API
 
 #### Nota client
 
