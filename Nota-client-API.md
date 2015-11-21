@@ -33,4 +33,4 @@ template for a suggested filename and build target (derived from the filename ex
 output path in the job hash is a directory), then this filename will be used. In the same manner, you can provide a filename without a file extension if you want to specify per job when calling the backend API.
 
 #### Footer
-At the moment broken due to bug https://github.com/ariya/phantomjs/issues/13644#issuecomment-149048161
+*BROKEN* due to bug https://github.com/ariya/phantomjs/issues/13644#issuecomment-149048161
