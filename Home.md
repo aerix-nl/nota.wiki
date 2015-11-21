@@ -23,4 +23,5 @@ template structure, and how to interface with Nota in your document.
 
 #### Other
 * [Scability](https://github.com/aerix-nl/nota/wiki/Scalability)
+* [Architecture](https://github.com/aerix-nl/nota/wiki/Architecture)
 * [Known problems](https://github.com/aerix-nl/nota/wiki/Known-problems)
