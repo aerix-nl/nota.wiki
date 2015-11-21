@@ -1,4 +1,4 @@
-# Loading Nota client
+# Requiring Nota client
 It's recommended to use RequireJS, which is shipped with Nota, and always available from the server at `/nota/vendor/requirejs/require.js`
 
 Once RequireJS is loaded, load it using:
