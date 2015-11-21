@@ -45,3 +45,9 @@ footer = {
 }
 ```
 Height can be any CSS like height expression, and contents a simple Handlebars.js like HTML template string. Only simple variable string interpolation is supported, not full Handlebars templating!
+
+By default, the backend will attempt try apply the styling of your template. If this fails, you can disable it using
+```javascript
+footer.sampleStyles = false
+```
+and instead apply your own styles manually using inline styling on the style attribute.
