@@ -10,7 +10,7 @@ Welcome to the Nota wiki!
 
 #### Designing templates
 
-* Template types
+* [Template types](https://github.com/aerix-nl/nota/wiki/Template-types)
 
 For now we recommend cloning one of the following free example templates, and
 customizing for your own cuse from there on:
