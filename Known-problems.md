@@ -1,5 +1,3 @@
-
-## Known problems
 Nota is young, experimental, and built on a still developing tech stack. There
 are still quite some shortcomings and bugs (none that aren't likely to be
 fixed in the near future). That said, we've been able to use Nota in
