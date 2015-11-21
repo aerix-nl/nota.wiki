@@ -19,7 +19,7 @@ Per data render job your template can provide Nota with some data about the curr
 capture. Just before the caputure the Nota backend will request this data from the respective document properties using the `Nota.getDocumentProperty(property);` interface on the client.
 
 #### Meta data
-Use `Nota.setDocumentProperty('meta', hash)` to set a object hash containg meta data about the data render job your template just finished. It could look like
+Use `Nota.setDocumentProperty('meta', meta)` to set a object hash containing meta data about the data render job your template just finished. It could look like
 ```javascript
 meta = {
   filename: 'Invoice_2014.0042-Client_Name.pdf'
@@ -35,3 +35,13 @@ output path in the job hash is a directory), then this filename will be used. In
 #### Footer
 _BROKEN!_
 Due to bug https://github.com/ariya/phantomjs/issues/13644#issuecomment-149048161
+
+Use `Nota.setDocumentProperty('meta', footer)` to set a object hash containing like this:
+```javascript
+footer = {
+  height: "1cm"
+  contents: "<footer>Page <strong>{{pageNum}}</strong> of {{numPages}}</footer>"
+</footer>
+}
+```
+Height can be any CSS like height expression, and contents a simple Handlebars.js like HTML template string. Only simple variable string interpolation is supported, not full Handlebars templating!
