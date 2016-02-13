@@ -33,7 +33,7 @@ The `filename` property provides a way for the Nota backend to 'asks' your templ
 #### Footer
 **NOTICE! Broken due to [bug in PhantomJS](https://github.com/ariya/phantomjs/issues/13644#issuecomment-149048161) (Nota dependency)**
 
-Use `Nota.setDocumentProperty('footer', footer)` to set a object hash containing like this:
+Use `Nota.setDocumentProperty('footer', footerProperties)` to set a object hash containing like this:
 ```javascript
 footerProperties = {
   height: "1cm"
