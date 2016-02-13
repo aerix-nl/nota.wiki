@@ -1,3 +1,5 @@
+It's highly recommended to add a Nota definition to your template in the form of `nota.json` in the root of your template directory. An example of such a file (from the [example invoice template](https://github.com/aerix-nl/nota-example-invoice) shipped with [Nota CLI](https://github.com/aerix-nl/nota-cli)):
+
 ```json
 {
   "name": "aerix-invoice-nota-template",
