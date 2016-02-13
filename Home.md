@@ -5,6 +5,7 @@ Welcome to the Nota wiki!
 Coming soon
 * About Nota server
 * Nota server API
+* About build targets
 
 #### Nota client
 
