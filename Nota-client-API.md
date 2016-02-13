@@ -19,9 +19,9 @@ Per data render job your template can provide Nota with some data about the curr
 capture. Just before the caputure the Nota backend will request this data from the respective document properties using the `Nota.getDocumentProperty(property);` interface on the client.
 
 #### Meta data
-Use `Nota.setDocumentProperty('meta', meta)` to set a object hash containing meta data about the data render job your template just finished. It could look like
+Use `Nota.setDocumentProperty('meta', metaData)` to set a object hash containing meta data about the data render job your template just finished. It could look like
 ```javascript
-meta = {
+metaData = {
   filename: 'Invoice_2014.0042-Client_Name.pdf'
 }
 ````
@@ -33,9 +33,9 @@ The `filename` property provides a way for the Nota backend to 'asks' your templ
 #### Footer
 **NOTICE! Broken due to [bug in PhantomJS](https://github.com/ariya/phantomjs/issues/13644#issuecomment-149048161) (Nota dependency)**
 
-Use `Nota.setDocumentProperty('meta', footer)` to set a object hash containing like this:
+Use `Nota.setDocumentProperty('footer', footer)` to set a object hash containing like this:
 ```javascript
-footer = {
+footerProperties = {
   height: "1cm"
   contents: "<footer>Page <strong>{{pageNum}}</strong> of {{numPages}}</footer>"
 </footer>
@@ -45,6 +45,6 @@ Height can be any CSS like height expression, and contents a simple Handlebars.j
 
 By default, the backend will attempt try apply the styling of your template. If this fails, you can disable it using
 ```javascript
-footer.sampleStyles = false
+footerProperties.sampleStyles = false
 ```
 and instead apply your own styles manually using inline styling on the style attribute.
