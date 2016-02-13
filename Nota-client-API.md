@@ -38,7 +38,6 @@ Use `Nota.setDocumentProperty('footer', footerProperties)` to set a object hash 
 footerProperties = {
   height: "1cm"
   contents: "<footer>Page <strong>{{pageNum}}</strong> of {{numPages}}</footer>"
-</footer>
 }
 ```
 Height can be any CSS like height expression, and contents a simple Handlebars.js like HTML template string. Only simple variable string interpolation is supported, not full Handlebars templating!
