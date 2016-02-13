@@ -13,7 +13,7 @@ Essentially the same as the initialization start event. Cancels the automatic re
 #### `'tempalte:render:done'`
 Signal that the template has finished rendering the data, and is ready to be captured to it's build target. Your template should set any optional meta data before calling this.
 
-# Setting document properties
+# `Nota.setDocumentPropety(metaKey, metaValue)`
 
 Per data render job your template can provide Nota with some data about the current current document
 capture. Just before the caputure the Nota backend will request this data from the respective document properties using the `Nota.getDocumentProperty(property);` interface on the client.
