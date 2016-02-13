@@ -1,4 +1,4 @@
-# Events
+# `Nota.trigger()` events
 If you're using a scripted, data driven template and either need more time for initialization or rendering, or are annoyed with the inefficient use of timeouts because your template renders very quickly, you can choreograph rendering and capture timing with the backend. The `Nota` object exposes the `trigger` function, which can be called with a string, coding an event, which will be sent to the backend.
 
 #### `'template:init:start'`
