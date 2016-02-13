@@ -26,11 +26,9 @@ meta = {
 }
 ````
 So far, only the `filename` property of the hash is used by Nota, but you can extend it with
-whatever data you like. This can be handy if your building an application that uses the Nota API and needs more meta data about the jobs your rendering. See the `Nota.queue` backend API.
+whatever data you like. This can be handy if your building an application that uses the Nota API for generating documents, and want to receive additional meta data per job. See the `Nota.queue` backend API about how this data is retrieved.
 
-The `filename` property provides a way for the Nota backend to 'asks' your
-template for a suggested filename and build target (derived from the filename extension). If no output filename is provided  with the Nota backend API call (or the
-output path in the job hash is a directory), then this filename will be used. In the same manner, you can provide a filename without a file extension if you want to specify per job when calling the backend API.
+The `filename` property provides a way for the Nota backend to 'asks' your template for a suggested filename and build target (derived from the filename extension). If no output filename is provided  with the Nota backend API call (or the output path in the job hash is a directory), then this filename will be used. In the same manner, you can provide a filename without a file extension if you want to specify per job when calling the backend API.
 
 #### Footer
 _BROKEN!_
