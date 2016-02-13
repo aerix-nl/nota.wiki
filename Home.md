@@ -15,6 +15,7 @@ Coming soon
 #### Designing templates
 
 * [Template types](https://github.com/aerix-nl/nota/wiki/Template-types)
+* [Template definition file `nota.json`](https://github.com/aerix-nl/nota/wiki/Template-definition-file)
 
 For now we recommend cloning one of the following free example templates, and
 customizing for your own cuse from there on:
