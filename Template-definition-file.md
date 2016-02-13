@@ -21,3 +21,12 @@ It's highly recommended to add a Nota definition to your template in the form of
   }
 }
 ```
+
+## `name`
+Just for readability convenience and identification. Can be any plain text string.
+
+## `exampleData`
+Recommended for use cases like development and previewing your template in the browser.
+
+## `defaultFilename`
+In case no output filename is specified with a render job, and the template doesn't propose a filename using the client's [`Nota.setDocumentProperty('meta'`](https://github.com/aerix-nl/nota/wiki/Nota-client-API#notasetdocumentpropety) API
