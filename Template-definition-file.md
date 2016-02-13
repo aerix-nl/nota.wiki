@@ -29,4 +29,7 @@ Just for readability convenience and identification. Can be any plain text strin
 Recommended for use cases like development and previewing your template in the browser.
 
 ## `defaultFilename`
-In case no output filename is specified with a render job, and the template doesn't propose a filename using the client's [`Nota.setDocumentProperty('meta'`](https://github.com/aerix-nl/nota/wiki/Nota-client-API#notasetdocumentpropety) API
+Fallback filename in case no output filename is specified with a render job, and the template doesn't propose a filename using the client's [`Nota.setDocumentProperty('meta', metaOptions)`](https://github.com/aerix-nl/nota/wiki/Nota-client-API#notasetdocumentpropety) API.
+
+## `defaultBuildTarget`
+Fallback build target when no build target is specified with a render job, and the template doesn't propose a filename with an extension that equals a supported build target (see `defaultFilename` and [build targets]()).
