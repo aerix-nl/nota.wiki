@@ -1,1 +1,21 @@
-nota.json
+```json
+{
+  "name": "aerix-invoice-nota-template",
+  "exampleData": "json/preview.json",
+  "defaultFilename": "example-invoice",
+  "defaultBuildTarget": "pdf",
+  "paperSize": {
+    "format": "A4",
+    "orientation": "portrait",
+    "margin": {
+      "top": "15mm",
+      "left": "21mm",
+      "right": "21mm",
+      "bottom": "15mm",
+      "deferHorizontal": true,
+      "deferVertical": false
+    },
+    "border": "0cm"
+  }
+}
+```
