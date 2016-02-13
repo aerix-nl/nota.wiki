@@ -31,7 +31,7 @@ whatever data you like. This can be handy if your building an application that u
 The `filename` property provides a way for the Nota backend to 'asks' your template for a suggested filename and build target (derived from the filename extension). If no output filename is provided  with the Nota backend API call (or the output path in the job hash is a directory), then this filename will be used. In the same manner, you can provide a filename without a file extension if you want to specify per job when calling the backend API.
 
 #### Footer
-*Broken due to bug in dependency: https://github.com/ariya/phantomjs/issues/13644#issuecomment-149048161 *
+*Broken due to [bug in PhantomJS](https://github.com/ariya/phantomjs/issues/13644#issuecomment-149048161) (Nota dependency)*
 
 Use `Nota.setDocumentProperty('meta', footer)` to set a object hash containing like this:
 ```javascript
