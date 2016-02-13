@@ -8,7 +8,7 @@ This cancels the automatic template initialization timeout, and essentially prom
 Signal that the template has finished initialization and is ready to receive data.
 
 #### `'template:render:start'`
-Essentially the same as the initialization start event. Cancels the automatic render timeout, and gives you control. See the respective timeouts in the config for edge cases.
+Cancels the automatic render timeout, and gives you control similarly to the initialization start event. See the respective timeouts in the config for edge cases.
 
 #### `'tempalte:render:done'`
 Signal that the template has finished rendering the data, and is ready to be captured to it's build target. Your template should set any optional meta data before calling this.
