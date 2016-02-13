@@ -5,9 +5,9 @@ Nota is a document engine made for writing templates that are near build target 
 | File portability | ✅ Good | ✅ Good |
 | Size | ✅ Smallest | ❌ Poor |
 | Rendering speed | ✅ Fastest | ❌ Slowest |
-| Viewer ubiquity | ✅ Any browser | - Most platforms |
+| Viewer ubiquity | ✅ Any browser | •  Most platforms |
 | Responsive reflow | ✅ Extensive | ❌ Completely static |
 | Small device readability | ✅ Extensive | ❌ Zooming at best |
-| Rendering consistency | ✅ W3C standards | - Mostly consistent |
+| Rendering consistency | ✅ W3C standards | •    Mostly consistent |
 | Rich media support | ✅ Extensive | ❌ Ugly |
 | Scripting | ✅ Reboot possible | ❌ Insecure at best |
