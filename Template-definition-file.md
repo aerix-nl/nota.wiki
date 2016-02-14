@@ -17,6 +17,14 @@ It's highly recommended to add a Nota definition to your template in the form of
       "deferVertical": false
     },
     "border": "0cm"
+  },
+  "timeouts": {
+    "resourcesLoaded":      1500,
+    "templateInitSlow":     1500,
+    "templateInitDead":     8000,
+    "templateRenderSlow":   1500,
+    "templateRenderDead":   8000,
+    "errorAbort":           2000
   }
 }
 ```
