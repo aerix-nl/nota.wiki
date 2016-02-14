@@ -20,11 +20,11 @@ It's highly recommended to add a Nota definition to your template in the form of
   },
   "timeouts": {
     "resourcesLoaded":      1500,
-    "templateInitSlow":     1500,
-    "templateInitDead":     8000,
-    "templateRenderSlow":   1500,
-    "templateRenderDead":   8000,
-    "errorAbort":           2000
+    "templateInitSlow":     500,
+    "templateInitDead":     2000,
+    "templateRenderSlow":   500,
+    "templateRenderDead":   2000,
+    "errorAbort":           1000
   }
 }
 ```
