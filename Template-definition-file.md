@@ -37,3 +37,14 @@ Recommended for use cases like development and previewing your template in the b
 
 ## `defaultFilename`
 Fallback filename in case no output filename is specified with a render job, and the template doesn't propose a filename using the client's [`Nota.setDocumentProperty('meta', metaOptions)`](https://github.com/aerix-nl/nota/wiki/Nota-client-API#notasetdocumentpropety) API. If no build target is specified with a job, Nota will also use this default filename to check for an file extension that matches with a supported build target (also see the [About build targets](https://github.com/aerix-nl/nota/wiki/About-build-targets) page).
+
+## `paperSize`
+
+## `timeouts`
+These will override the defaults in the Nota [`default-config.json`](https://github.com/aerix-nl/nota/blob/master/config-default.json). Leave omitted the use the defaults. You can use this override to tighten the timings of your render loop and increase performance. Use carefully, because too tight timeouts will mistake a heavy render job for a crashed one and kill it prematurely.
+#### `resourcesLoaded`
+#### `templateInitSlow`
+#### `templateInitDead`
+#### `templateRenderSlow`
+#### `templateRenderDead`
+#### `errorAbort`
