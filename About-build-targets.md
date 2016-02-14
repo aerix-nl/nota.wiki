@@ -11,6 +11,6 @@ Nota is a document engine made for writing templates that are near build target 
 | Rendering consistency | ✅ W3C standards | • Mostly consistent |
 | Transfer as email | ✅ As email body | • As attachment |
 | Text selection | ✅ Extensive | • Bugged (Linux only) |
-| Embed media (e.g. video) | ✅ Extensive | ❌ Poor/extensions |
+| Embed media (e.g. video) | ✅ Extensive | ❌ Poor/ugly (Flash) |
 | Media access (e.g. copy image) | ✅ Extensive | ❌ Closed |
 | Scripting | ✅ Reboot possible in browser | ❌ Insecure and ugly at best |
