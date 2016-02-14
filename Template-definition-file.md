@@ -42,9 +42,9 @@ Fallback filename in case no output filename is specified with a render job, and
 
 ## `timeouts`
 These will override the defaults in the Nota [`default-config.json`](https://github.com/aerix-nl/nota/blob/master/config-default.json). Leave omitted the use the defaults. You can use this override to tighten the timings of your render loop and increase performance. Use carefully, because too tight timeouts will mistake a heavy render job for a crashed one and kill it prematurely.
-#### `resourcesLoaded`
-#### `templateInitSlow`
-#### `templateInitDead`
-#### `templateRenderSlow`
-#### `templateRenderDead`
-#### `errorAbort`
+##### `resourcesLoaded`
+##### `templateInitSlow`
+##### `templateInitDead`
+##### `templateRenderSlow`
+##### `templateRenderDead`
+##### `errorAbort`
